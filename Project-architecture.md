@@ -12,3 +12,7 @@
   * configure open ai and call model gpt-4, demo not move that part to admin console
   * handle on health raw data
   * training for chat
+
+
+Test data preparation
+ * medical query round-trip in Chat for some typical illness
