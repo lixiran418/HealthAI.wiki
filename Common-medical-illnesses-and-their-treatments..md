@@ -1,4 +1,4 @@
-1. Common Cold/
+1. Common Cold  
 Symptoms: Runny nose, sore throat, coughing, sneezing, mild fever.
 Solutions:
 Rest and stay hydrated.
