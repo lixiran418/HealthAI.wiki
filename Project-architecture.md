@@ -5,7 +5,7 @@
   * User UI will have the confirm conlusion form and show on chat
 2. Server side
    * chat by illness type to have question list to get the summary template with end user
-   * chat session, have the summary template and set on the Kafka server, registry for Kafa message ,AI module call LLM model context and integration process ,send back AI conclusion form
+   * chat session, have the summary template and set on the Kafka server, AI module register Kafa message ,AI module call LLM model context and integration process ,send back AI conclusion form
    * AI conclusion form send to Kafa and GP register wait for the message ,and notify the GP client(web/mobile app)
    * end user get GP conclusion form，currently end user have the message queue and show on the chat client
    * data persistence for chats details, and summary form, AI conclusion form and GP confirm form
