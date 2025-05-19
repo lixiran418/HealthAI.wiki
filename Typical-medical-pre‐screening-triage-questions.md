@@ -1,7 +1,7 @@
 Typical medical pre-screening triage questions are designed to gather initial information about a patient's symptoms, medical history, and the urgency of their condition. These questions help healthcare providers prioritize care and decide on the next steps. Below is a list of commonly used pre-screening triage questions: 
  
 1. Personal Information 
-• What is your full name? 
+• What is your full name?  
 • What is your date of birth? 
 • What is your contact information? 
  
