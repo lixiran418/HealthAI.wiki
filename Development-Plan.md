@@ -88,8 +88,6 @@
 
 ---
 
-Here's a detailed breakdown of the AI implementation for the health application software with AI-driven questions and triage:
-
 ---
 
 ## **AI Implementation Breakdown**
