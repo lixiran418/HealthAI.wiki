@@ -15,26 +15,26 @@ Typical medical pre-screening triage questions are designed to gather initial in
 • Are you currently taking any medications? If yes, please list them.  
 • Do you have any known allergies (e.g., to medications, foods, or other substances)? 
  
-4. Recent Changes 
-• Have you had any recent injuries or surgeries? 
-• Have you noticed any changes in appetite, weight, or energy levels? 
+4. Recent Changes   
+• Have you had any recent injuries or surgeries?  
+• Have you noticed any changes in appetite, weight, or energy levels?  
  
-5. Specific Symptom-Related Questions 
-• Fever: Have you had a fever? If yes, what was the highest temperature recorded? 
-• Breathing: Are you experiencing difficulty breathing or shortness of breath? 
-• Chest Pain: Are you experiencing chest pain or pressure? If yes, does it radiate to other parts of your body (e.g., arms, back)? 
-• Gastrointestinal: Are you experiencing nausea, vomiting, or diarrhea? If yes, for how long? 
-• Neurological: Have you experienced dizziness, confusion, or loss of consciousness? 
+5. Specific Symptom-Related Questions  
+• Fever: Have you had a fever? If yes, what was the highest temperature recorded?  
+• Breathing: Are you experiencing difficulty breathing or shortness of breath?  
+• Chest Pain: Are you experiencing chest pain or pressure? If yes, does it radiate to other parts of your body (e.g., arms, back)?  
+• Gastrointestinal: Are you experiencing nausea, vomiting, or diarrhea? If yes, for how long?  
+• Neurological: Have you experienced dizziness, confusion, or loss of consciousness?  
  
-6. COVID-19 Screening (if relevant) 
-• Have you experienced any flu-like symptoms (e.g., cough, fever, fatigue) recently? 
-• Have you been in contact with someone diagnosed with COVID-19? 
-• Have you traveled to any high-risk areas recently? 
+6. COVID-19 Screening (if relevant)  
+• Have you experienced any flu-like symptoms (e.g., cough, fever, fatigue) recently?  
+• Have you been in contact with someone diagnosed with COVID-19?  
+• Have you traveled to any high-risk areas recently?  
  
-7. Lifestyle and Social History 
-• Do you smoke or use tobacco products? 
-• Do you consume alcohol? If yes, how often? 
-• Do you use recreational drugs? 
+7. Lifestyle and Social History  
+• Do you smoke or use tobacco products?  
+• Do you consume alcohol? If yes, how often?  
+• Do you use recreational drugs?  
  
 8. Urgency and Red Flags  
 • Are you currently experiencing a medical emergency?  
@@ -42,8 +42,8 @@ Typical medical pre-screening triage questions are designed to gather initial in
 • Do you feel like your condition is life-threatening?  
  
 9. Family History 
-• Does anyone in your family have a history of similar symptoms or medical conditions?  
-• Is there a family history of chronic diseases (e.g., cancer, heart disease, diabetes)?  
+• Does anyone in your family have a history of similar symptoms or medical conditions?   
+• Is there a family history of chronic diseases (e.g., cancer, heart disease, diabetes)?   
  
 10. Follow-Up  
 • Have you seen a doctor or received any treatment for this issue before?  
