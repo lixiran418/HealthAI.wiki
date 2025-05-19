@@ -41,7 +41,7 @@ Typical medical pre-screening triage questions are designed to gather initial in
 • Have your symptoms worsened significantly in the past few hours?  
 • Do you feel like your condition is life-threatening?  
  
-9. Family History 
+9. Family History  
 • Does anyone in your family have a history of similar symptoms or medical conditions?   
 • Is there a family history of chronic diseases (e.g., cancer, heart disease, diabetes)?   
  
