@@ -11,13 +11,13 @@
 
 #### **b. Estimated Development Time**
 - **Phase 1:** 9 PM (1,440 hours)
-- **Phase 2:** 36 PM (5,760 hours)
-- **Phase 3:** 36 PM (5,760 hours)
+- **Phase 2:** 30 PM (4,800 hours)
+- **Phase 3:** 30 PM (4,800 hours)
 
 #### **c. Cost Breakdown**
-- **Total Hours:** ~12,960 hours
+- **Total Hours:** ~11,040 hours
 - **Hourly Rate Average:** $30/hour
-- **Total Development Cost:** **$388,800** (12,960 hours × $30/hour)
+- **Total Development Cost:** **$331,200** (11,040 hours × $30/hour)
 
 ---
 
@@ -64,7 +64,7 @@
 ## **Total Estimated Cost**
 | **Category**               | **Cost**         |
 |-----------------------------|------------------|
-| Development                 | $388,800          |
+| Development                 | $331,200          |
 | AI Implementation           | $26,000          |
 | Infrastructure              | $4,200           |
 | Compliance and Security     | $20,000          |
