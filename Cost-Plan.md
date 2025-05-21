@@ -4,10 +4,10 @@
 
 ### **1. Development Costs**
 #### **a. Team Composition**
-- **Frontend Developers (0.5):** $30/hour each 
-- **Backend Developers (1):** $40/hour each
-- **AI/ML Engineers (1):** $50/hour each
-- **Quality Assurance Engineer (0.5):** $30/hour
+- **Frontend Developers (0.5):** $20/hour each 
+- **Backend Developers (1):** $30/hour each
+- **AI/ML Engineers (1):** $40/hour each
+- **Quality Assurance Engineer (0.5):** $20/hour
 
 #### **b. Estimated Development Time**
 - **Phase 1:** 9 PM (1,440 hours)
@@ -16,8 +16,8 @@
 
 #### **c. Cost Breakdown**
 - **Total Hours:** ~12,960 hours
-- **Hourly Rate Average:** $40/hour
-- **Total Development Cost:** **$518,400** (12,960 hours × $40/hour)
+- **Hourly Rate Average:** $30/hour
+- **Total Development Cost:** **$388,800** (12,960 hours × $30/hour)
 
 ---
 
