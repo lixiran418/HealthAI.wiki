@@ -25,7 +25,7 @@
 #### **a. AI Model Training and Development**
 - **Dataset Acquisition or Licensing:** $5,000.
 - **ChatGPT Models:** $2,000 
-- **Custom Model Development:** 27 PM.
+- **Custom Model Development:** ~400 hours × $40/hour = $16,000..
 
 #### **b. Hosting and Processing Costs**
 - **Cloud Compute for AI :** $500/month × 12 months = **$6,000**.
