@@ -18,10 +18,9 @@
 
 
 
-### **Establish Design and Development Approach**
-#### 1. **AI Workflow Design**  
-   integrate with chatgpt  
-   - **Triage Recommendation System**:
+### **Design and Development Plan**
+#### 1. **AI Workflow Design**       
+   - **Integrate with ChatGPT to build a triage recommendation system**:
      - Develop a scoring algorithm combining symptoms, user profile data (e.g., age, medical history), and urgency thresholds.
      - Output clear recommendations (e.g., "Self-care recommended" or "Consult a doctor within 24 hours").
 
@@ -29,18 +28,16 @@
    - **Frontend**:
      - **Framework**: React Native for cross-platform mobile app development.
      - **UI/UX Design**:
-       - Focus on simplicity and accessibility (e.g., large buttons, clear instructions).
-       - Use healthcare-friendly color schemes (blue/green tones for trust and calmness).
+       - Focus on simplicity and accessibility.
+       - Use healthcare-friendly color schemes.
    - **Backend**:
      - **API Framework**: Node.js with Express or Python Django for handling user requests.
-     - **AI Model Hosting**:
-       - Use TensorFlow Serving, FastAPI, or cloud-based ML APIs (e.g., AWS SageMaker, Azure AI) to deploy AI models.
+     - **ChatGPT API Integration**: Train with provided medical dataset.
      - **Database**:
        - **Relational Database (e.g., PostgreSQL)**: User profiles, medical history, and appointments.
        - **NoSQL Database (e.g., MongoDB)**: Chat logs, unstructured conversational data.
    - **Third-Party Integrations**:
-     - Telemedicine (e.g., Twilio for video calls).
-     - Local healthcare services (e.g., pharmacies, lab test booking APIs).
+     - Local healthcare services.
 
 #### 3. **Development Timeline**
    - **Phase 1: Minimum Viable Product (MVP) Development (9 PM)**:
