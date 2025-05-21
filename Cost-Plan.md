@@ -64,11 +64,11 @@
 ## **Total Estimated Cost**
 | **Category**               | **Cost**         |
 |-----------------------------|------------------|
-| Development                 | $518,400          |
+| Development                 | $388,800          |
 | AI Implementation           | $26,000          |
 | Infrastructure              | $4,200           |
 | Compliance and Security     | $20,000          |
-| **Total Estimated Cost**    | **$**     |
+| **Total Estimated Cost**    | **$439,000**     |
 
 ---
 
