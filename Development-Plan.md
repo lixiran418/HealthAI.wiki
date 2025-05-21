@@ -10,8 +10,8 @@
      - Assess urgency based on user responses and medical history.
      - Categorize users into priority levels (e.g., self-care, consult a doctor, emergency).
    - **User Profiles**:
-     - Allow users to create profiles with personal and medical details (e.g., age, gender, medical history, medications).
-     - Store historical data for personalized recommendations.
+     - Read user profiles with personal and medical details (e.g., age, gender, medical history, medications).
+     - Store historical data for personalized recommendations, including chat history.
    - **Integration with Telemedicine Services**:
      - Provide options to book virtual consultations with healthcare providers.
    - **Educational Resources**:
