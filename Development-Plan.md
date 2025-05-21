@@ -52,7 +52,7 @@
 5.3 conclusion and send summary to chatgpt(jin jun): summary and urgency
 5.4 take action: contact GP with conclusion - backend(xi ran)
 5.5 GP feedback with treatment - backend
-   - **Phase 2: online service for internal use( 30 PM)**:
+   - **Phase 2: online service for internal use( 24 PM)**:
      - interact data source API and hosting big data set
      - transfer source data to training data.
      - AI data compliance verification
@@ -60,7 +60,7 @@
      - 10 typical sickness based on data size(10M token total)
      - front UX both web and mobile app
      - security: Ensure encryption of data in transit (using HTTPS/TLS); Implement secure user authentication
-   - **Phase 3: audio interaction and digital doctor character (30 PM)**:
+   - **Phase 3: audio interaction and digital doctor character (24 PM)**:
      - AI voice.
      - Monitor performance and reliability
      - Scalability
