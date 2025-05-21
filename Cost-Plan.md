@@ -17,7 +17,7 @@
 #### **c. Cost Breakdown**
 - **Total Hours:** ~9,120 hours
 - **Hourly Rate Average:** $30/hour
-- **Total Development Cost:** **$331,200** (9,120 hours × $30/hour)
+- **Total Development Cost:** **$273,600** (9,120 hours × $30/hour)
 
 ---
 
