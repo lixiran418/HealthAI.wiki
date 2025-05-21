@@ -1,7 +1,7 @@
 
 ---
 
-####  **Core Functionalities**
+###  **Core Functionalities**
    - **AI-Powered Question Answering**:
      - Enable users to input symptoms or health-related queries.
      - Provide evidence-based responses using AI trained on medical data.
