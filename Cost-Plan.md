@@ -23,7 +23,7 @@
 
 ### **2. AI Model Development and Integration**
 #### **a. AI Model Training and Development**
-- **Dataset Acquisition or Licensing:** $5,000 (??).
+- **Dataset Acquisition or Licensing:** $5,000.
 - **ChatGPT Models:** $2,000 
 - **Custom Model Development:** 27 PM.
 
@@ -68,15 +68,8 @@
 | AI Implementation           | $26,000          |
 | Infrastructure              | $4,200           |
 | Compliance and Security     | $20,000          |
-| Maintenance and Updates     | $16,400          |
-| Marketing and Launch        | $5,200           |
-| Contingency Budget (10%)    | $15,620          |
 | **Total Estimated Cost**    | **$173,820**     |
 
 ---
 
-### **Notes**
-1. **Scalability**: Costs may increase with user base growth (e.g., cloud hosting, AI processing).
-2. **Ongoing Costs**: Post-launch, maintenance, and compliance updates constitute recurring expenses.
-3. **Customization**: Costs may vary based on additional features or integrations.
 
