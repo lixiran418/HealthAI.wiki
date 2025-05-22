@@ -40,18 +40,18 @@
      - Local healthcare services.
 
 #### 2.3. **Development Timeline**
-   - **Phase 1: Minimum Viable Product (MVP) Development (9 PM)**:
+   - **Phase 1: Minimum Viable Product (MVP) Development (3 months = 9 PM)**:
      - Develop user registration.
      - Build a user-friendly interface for web devices.
-     - pure text
-     - 1 typical sickness
-     - fake health data
-     - question-answer process
-5.1 prompt hi to user with question (data collection xiaojin - backend xiran)
-5.2 AI doctor provides QA list(xiao jin) - backend(xi ran)
-5.3 conclusion and send summary to chatgpt(jin jun): summary and urgency
-5.4 take action: contact GP with conclusion - backend(xi ran)
-5.5 GP feedback with treatment - backend
+     - Provide pure text communication for users and AI doctor 
+     - Recognize and provide medical advice for **one **typic illness
+     - Import fake health data before triage process
+     - Implement AI-driven question-answer process:
+       - a. Prompt hi to user and read user medical history
+       - b. AI doctor provides QA list to user
+       - c. AI doctor collect enough information and send summary to ChatGPT and get conclusion of sickness urgency for user
+       - d. Backend take action : contact GP with conclusion of urgency
+       - e. GP feedback with treatment 
    - **Phase 2: online service for internal use( 24 PM)**:
      - interact data source API and hosting big data set
      - transfer source data to training data.
