@@ -52,14 +52,14 @@
        - c. AI doctor collect enough information and send summary to ChatGPT and get conclusion of sickness urgency for user
        - d. Backend take action : contact GP with conclusion of urgency
        - e. GP feedback with treatment 
-   - **Phase 2: online service for internal use( 24 PM)**:
-     - interact data source API and hosting big data set
-     - transfer source data to training data.
+   - **Phase 2: Online Service for Internal Use( 8 months = 24 PM)**:
+     - Interact data source API and hosting big data set
+     - Transfer source data to training data
      - AI data compliance verification
      - FVT testing for AI system
-     - 10 typical sickness based on data size(10M token total)
-     - front UX both web and mobile app
-     - security: Ensure encryption of data in transit (using HTTPS/TLS); Implement secure user authentication
+     - Support **ten **typical sickness based on data size(10M token total)
+     - Front UX both web and mobile app are provided
+     - Security: Ensure encryption of data in transit (using HTTPS/TLS); Implement secure user authentication
    - **Phase 3: audio interaction and digital doctor character (24 PM)**:
      - AI voice.
      - Monitor performance and reliability
