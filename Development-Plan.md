@@ -1,7 +1,7 @@
 
 ---
 
-###  **Core Functionalities**
+###  **1. Core Functionalities**
    - **AI-Powered Question Answering**:
      - Enable users to input symptoms or health-related queries.
      - Provide evidence-based responses using AI trained on medical data.
@@ -18,13 +18,13 @@
 
 
 
-### **Design and Development Plan**
-#### 1. **AI Workflow Design**       
+### **2. Design and Development Plan**
+#### 2.1. **AI Workflow Design**       
    - **Integrate with ChatGPT to build a triage recommendation system**:
      - Develop a scoring algorithm combining symptoms, user profile data (e.g., age, medical history), and urgency thresholds.
      - Output clear recommendations (e.g., "Self-care recommended" or "Consult a doctor within 24 hours").
 
-#### 2. **System Architecture**
+#### 2.2. **System Architecture**
    - **Frontend**:
      - **Framework**: React Native for cross-platform mobile app development.
      - **UI/UX Design**:
@@ -39,7 +39,7 @@
    - **Third-Party Integrations**:
      - Local healthcare services.
 
-#### 3. **Development Timeline**
+#### 2.3. **Development Timeline**
    - **Phase 1: Minimum Viable Product (MVP) Development (9 PM)**:
      - Develop user registration.
      - Build a user-friendly interface for web devices.
@@ -70,5 +70,5 @@
      - HADR and disaster recovery
      - Monitoring and Maintenance
 
-
+### **4. Cost Plan**
 ---
