@@ -44,7 +44,7 @@
      - Develop user registration.
      - Build a user-friendly interface for web devices.
      - Provide pure text communication for users and AI doctor 
-     - Recognize and provide medical advice for **one **typic illness
+     - Recognize and provide medical advice for 1 typical illness
      - Import fake health data before triage process
      - Implement AI-driven question-answer process:
        - a. Prompt hi to user and read user medical history
@@ -57,16 +57,16 @@
      - Transfer source data to training data
      - AI data compliance verification
      - FVT testing for AI system
-     - Support **ten **typical sickness based on data size(10M token total)
+     - Support 10 typical sickness based on data size(10M token total)
      - Front UX both web and mobile app are provided
      - Security: Ensure encryption of data in transit (using HTTPS/TLS); Implement secure user authentication
-   - **Phase 3: audio interaction and digital doctor character (24 PM)**:
+   - **Phase 3: Provide audio interaction and digital doctor character over worldwide (8 months = 24 PM)**:
      - AI voice.
      - Monitor performance and reliability
      - Scalability
-     - fix bugs for AI health system
-     - collect user feedback, and plan for iterative improvements.
-     - security: Comply with healthcare regulations for data privacy and security.
+     - Fix bugs for AI health system
+     - Collect user feedback, and plan for iterative improvements.
+     - Security: Comply with healthcare regulations for data privacy and security.
      - HADR and disaster recovery
      - Monitoring and Maintenance
 
